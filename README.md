@@ -2,8 +2,6 @@
 
 一个使用原生 HTML5 Canvas + JavaScript 实现的经典坦克大战游戏。
 
-![坦克大战](./screenshot.png)
-
 ## 在线试玩
 
 直接在浏览器中打开 `index.html` 即可开始游戏。
